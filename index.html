@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ashish Singh — Frontend Developer with 4.5+ years experience in React, Angular & Custom WordPress development." />
+  <title>Ashish Developer — Frontend Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">AS</span>
+        <span class="logo-text">Ashish<span class="logo-accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="pill fade-in" style="--delay: 0.1s">
+        <span class="pulse-dot"></span>
+        <span>Available for new projects</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="word" style="--i:1">Hi,</span>
+        <span class="word" style="--i:2">I'm</span>
+        <span class="word gradient-text" style="--i:3">Ashish</span>
+        <span class="word gradient-text" style="--i:4">Singh.</span>
+        <br/>
+        <span class="word" style="--i:5">I</span>
+        <span class="word" style="--i:6">build</span>
+        <span class="word" style="--i:7">fast,</span>
+        <span class="word" style="--i:8">elegant</span>
+        <span class="word" style="--i:9">web</span>
+        <span class="word" style="--i:10">experiences.</span>
+      </h1>
+
+      <p class="hero-sub fade-in" style="--delay: 1.2s">
+        Frontend Engineer with <strong>4.5+ years</strong> of experience crafting performant interfaces in
+        <span class="chip">React</span>
+        <span class="chip">Angular</span>
+        <span class="chip">Custom WordPress</span>
+      </p>
+
+      <div class="hero-cta fade-in" style="--delay: 1.4s">
+        <a href="#projects" class="btn btn-primary">
+          View Projects
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+
+      <div class="hero-stats fade-in" style="--delay: 1.6s">
+        <div class="stat">
+          <div class="stat-num">4.5+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">25+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">90+</div>
+          <div class="stat-label">Core Web Vitals</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 — About</span>
+        <h2 class="section-title">Crafting interfaces that <span class="gradient-text">scale</span>.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a frontend developer based in Faridabad, India, focused on building accessible, high-performance
+            web applications. Over the last <strong>4.5+ years</strong>, I've shipped products across
+            real estate, logistics, SaaS, and e-commerce.
+          </p>
+          <p>
+            I care deeply about the craft — clean code, measured performance, and user experiences that feel
+            effortless. Whether it's reducing a bundle size by 30%, or hand-coding WordPress themes that hit 90+
+            on Core Web Vitals, I sweat the details.
+          </p>
+        </div>
+
+        <div class="about-skills reveal">
+          <h3 class="skills-title">Core Stack</h3>
+          <div class="skills-grid">
+            <div class="skill-tag">React</div>
+            <div class="skill-tag">Angular</div>
+            <div class="skill-tag">TypeScript</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">RxJS</div>
+            <div class="skill-tag">WordPress</div>
+            <div class="skill-tag">PHP</div>
+            <div class="skill-tag">Tailwind</div>
+            <div class="skill-tag">SCSS</div>
+            <div class="skill-tag">REST APIs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 — Experience</span>
+        <h2 class="section-title">Where I've <span class="gradient-text">shipped</span>.</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <div>
+                <h3>Software Developer — Angular</h3>
+                <p class="company">Zenwebnet</p>
+              </div>
+              <span class="duration">2 Years</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Built and optimized large-scale Angular applications using RxJS patterns and OnPush change detection.</li>
+              <li>Reduced production bundle size by <strong>30%</strong> through lazy loading and tree-shaking audits.</li>
+              <li>Architected reusable component libraries and shared services across product teams.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <div>
+                <h3>Senior Web Developer</h3>
+                <p class="company">Tech Deviser</p>
+              </div>
+              <span class="duration">1.5 Years</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Hand-coded custom WordPress themes from scratch — <strong>zero page builders</strong>.</li>
+              <li>Achieved consistent <strong>90+ Core Web Vitals</strong> scores across client sites.</li>
+              <li>Integrated ACF, WooCommerce, and custom REST endpoints for content-driven products.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-head">
+              <div>
+                <h3>React Web Developer</h3>
+                <p class="company">Crystal Websolution</p>
+              </div>
+              <span class="duration">1 Year</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Built reusable UI component systems with React and modern CSS architecture.</li>
+              <li>Converted complex Figma designs into pixel-perfect, responsive code.</li>
+              <li>Collaborated with designers on accessible, design-system-driven interfaces.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 — Projects</span>
+        <h2 class="section-title">Selected <span class="gradient-text">work</span>.</h2>
+        <p class="section-sub">A mix of products, dashboards, and platforms I've built over the years.</p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+
+      <div class="load-more-wrap">
+        <button class="btn btn-primary" id="loadMoreBtn">
+          <span id="loadMoreText">Load More Projects</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 — Education</span>
+        <h2 class="section-title">Academic <span class="gradient-text">background</span>.</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3>B.Tech — Electronics &amp; Communication</h3>
+          <p class="edu-inst">Aravali College of Engineering</p>
+          <span class="edu-level">Bachelor's Degree</span>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Higher Secondary (12th)</h3>
+          <p class="edu-inst">GVP Mathura</p>
+          <span class="edu-level">Senior Secondary</span>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3>Secondary (10th)</h3>
+          <p class="edu-inst">KL Mehta Dayanand</p>
+          <span class="edu-level">Secondary</span>
+        </div>
+      </div>
+
+      <div class="languages reveal">
+        <h3 class="lang-title">Languages</h3>
+        <div class="lang-grid">
+          <div class="lang-item">
+            <div class="lang-head">
+              <span class="lang-name">Hindi</span>
+              <span class="lang-level">Native</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill" style="--w: 100%"></div></div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-head">
+              <span class="lang-name">English</span>
+              <span class="lang-level">Professional Working</span>
+            </div>
+            <div class="lang-bar"><div class="lang-fill" style="--w: 85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 — Contact</span>
+        <h2 class="section-title">Let's build something <span class="gradient-text">great</span>.</h2>
+        <p class="section-sub">Open to freelance and full-time opportunities. Reach out through any channel below.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:ashishsingh0828@gmail.com" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Email</span>
+            <p class="contact-value">ashishsingh0828@gmail.com</p>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="tel:+919625181162" class="contact-card reveal">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <p class="contact-value">+91 96251 81162</p>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+
+        <div class="contact-card reveal">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Location</span>
+            <p class="contact-value">NIT/3, Faridabad, India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#home" class="logo">
+          <span class="logo-mark">AS</span>
+          <span class="logo-text">Ashish<span class="logo-accent">.dev</span></span>
+        </a>
+       
+      </div>
+
+      <div class="footer-right">
+        <span>© <span id="year"></span> Ashish Singh. Crafted with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
